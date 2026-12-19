@@ -24,5 +24,10 @@
 #     print(k)    
 
 
-for k in range(1,12,3):
-    print(k)
+# for k in range(1,12,3):
+#     print(k)
+
+marks = [1,2,3,4,5,6,7,8,9]
+
+for mark in marks:
+    print(mark)
